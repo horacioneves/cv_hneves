@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currículo Vitae</title>
+  <link rel="stylesheet" href="CSS/Style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <h1 id="name">Horácio Isalino Hulo Neves</h1>
+        <p class="role">Programador Web (HTML5, CSS3, JavaScript)</p>
+      </div>
+
+      <div class="actions">
+        <button class="btn" id="themeBtn" type="button">Alternar tema</button>
+        <button class="btn primary" id="printBtn" type="button">Imprimir / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <aside class="sidebar">
+      <section class="card">
+        <div class="avatar-wrap">
+          <img class="avatar" src="Photo/IMG_3960.jpg" alt="Foto de perfil" onerror="this.style.display='none'">
+          <div class="avatar-fallback" id="avatarFallback">HN</div>
+        </div>
+
+        <h2 class="section-title">Contacto</h2>
+        <ul class="list">
+          <li><strong>Email:</strong> <a href="mailto:horacioneves.kivembasoft@gmail.com">horacioneves.kivembasoft@gmail.com</a></li>
+          <li><strong>Local:</strong> Luanda, Angola</li>
+          <li><strong>GitHub:</strong> <a href="#" target="_blank" rel="noreferrer">github.com/seu-usuario</a></li>
+          <li><strong>LinkedIn:</strong> <a href="#" target="_blank" rel="noreferrer">linkedin.com/in/seu-perfil</a></li>
+          <li><strong>Portfólio:</strong> <a href="#" target="_blank" rel="noreferrer">seusite.com</a></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Competências</h2>
+        <div class="chips">
+          <span class="chip">HTML5</span>
+          <span class="chip">CSS3</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Responsivo</span>
+          <span class="chip">Flexbox/Grid</span>
+          <span class="chip">Git</span>
+          <span class="chip">APIs (básico)</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Idiomas</h2>
+        <ul class="list">
+          <li>Português — Nativo</li>
+          <li>Inglês — Intermédio (ex.: leitura técnica)</li>
+        </ul>
+      </section>
+    </aside>
+
+    <section class="content">
+      <section class="card">
+        <h2 class="section-title">Resumo Profissional</h2>
+        <p>
+          Programador web focado em criar páginas modernas, rápidas e responsivas.
+          Tenho experiência em estruturar interfaces com HTML, estilizar com CSS e adicionar interatividade com JavaScript,
+          buscando código limpo, acessibilidade básica e boa experiência do utilizador.
+        </p>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2 class="section-title">Experiência</h2>
+          <button class="btn small" id="toggleExperienceBtn" type="button">Mostrar/ocultar</button>
+        </div>
+
+        <div id="experienceBlock">
+          <article class="item">
+            <div class="item-head">
+              <h3>Programador Web — Freelance</h3>
+              <span class="meta">2024 — Presente</span>
+            </div>
+            <ul>
+              <li>Criação de landing pages responsivas e páginas institucionais.</li>
+              <li>Implementação de componentes com JavaScript (menus, validações, filtros).</li>
+              <li>Otimização básica (performance, estrutura semântica e organização do código).</li>
+            </ul>
+          </article>
+
+          <article class="item">
+            <div class="item-head">
+              <h3>Estágio / Projetos pessoais</h3>
+              <span class="meta">2023 — 2024</span>
+            </div>
+            <ul>
+              <li>Projetos para praticar DOM, eventos, formulários e consumo de APIs.</li>
+              <li>Versionamento com Git e publicação básica (ex.: GitHub Pages).</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Projetos</h2>
+
+        <article class="item">
+          <div class="item-head">
+            <h3>Site institucional responsivo</h3>
+            <span class="meta">HTML • CSS • JS</span>
+          </div>
+          <p class="muted">Página completa com secções, formulário e menu mobile.</p>
+          <p class="links">
+            <a href="#" target="_blank" rel="noreferrer">Demo</a>
+            <a href="#" target="_blank" rel="noreferrer">Código</a>
+          </p>
+        </article>
+
+        <article class="item">
+          <div class="item-head">
+            <h3>To-do list com LocalStorage</h3>
+            <span class="meta">JavaScript (DOM)</span>
+          </div>
+          <p class="muted">CRUD simples de tarefas e persistência no navegador.</p>
+          <p class="links">
+            <a href="#" target="_blank" rel="noreferrer">Demo</a>
+            <a href="#" target="_blank" rel="noreferrer">Código</a>
+          </p>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Formação</h2>
+        <article class="item">
+          <div class="item-head">
+            <h3>Curso / Escola / Treinamento</h3>
+            <span class="meta">Ano — Ano</span>
+          </div>
+          <p class="muted">Ex.: Desenvolvimento Web, fundamentos de front-end, etc.</p>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Certificações (opcional)</h2>
+        <ul class="list">
+          <li>Certificação X — Plataforma Y (Ano)</li>
+          <li>Certificação Z — Plataforma W (Ano)</li>
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Atualizado em <span id="updatedAt"></span></p>
+      <p class="muted">Dica: use “Imprimir / PDF” para exportar.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
